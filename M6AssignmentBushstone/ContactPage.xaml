@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="M6AssignmentBushstone.ContactPage"
+             Title="ContactPage"
+             NavigationPage.HasNavigationBar="False">
+    <Grid RowDefinitions="Auto,*">
+        <Frame Grid.Row="0" BackgroundColor="LightBlue" Padding="10">
+            <Label Text="Your Contacts" FontSize="20" FontAttributes="Bold" HorizontalTextAlignment="Center" x:Name="lblTitle"/>
+        </Frame>
+        <CollectionView Grid.Row="1" 
+                    x:Name="CvContacts" 
+                    IsGrouped="True" 
+                    SelectionMode="Single" 
+                    SelectionChanged="CvContacts_SelectionChanged">
+
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout Orientation="Vertical" Span="3"/>
+            </CollectionView.ItemsLayout>
+
+            <CollectionView.GroupHeaderTemplate>
+                <DataTemplate>
+                    <Label FontSize="20" FontAttributes="Bold" TextColor="AntiqueWhite" HorizontalTextAlignment="Center" BackgroundColor="Gray" Text="{Binding Letter}"/>
+                </DataTemplate>
+            </CollectionView.GroupHeaderTemplate>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <VerticalStackLayout Margin="20" Padding="10" >
+                        <Image HeightRequest="60" WidthRequest="60" Source="{Binding ImageName}"/>
+                        <Label FontSize="Medium" Text="{Binding Name}" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="M6AssignmentBushstone.ContactDetailPage"
+             Title="ContactDetailPage">
+    <Grid
+        RowDefinitions="Auto, Auto, Auto, Auto, *" 
+        Padding="20" >
+        <Image Grid.Row="0"
+           x:Name="ContactImage"
+           HeightRequest="300" />
+        <Label Grid.Row="1"
+           x:Name="LblName"
+           FontSize="Title"
+           HorizontalOptions="Center"/>
+        <Label Grid.Row="2"
+           x:Name="LblEmail"
+           FontSize="Subtitle"
+           HorizontalOptions="Center"/>
+        <Label Grid.Row="3"
+           x:Name="LblPhone"
+           FontSize="Subtitle"
+           HorizontalOptions="Center"/>
+        <Label Grid.Row="4"
+           x:Name="LblDesc"
+           FontSize="Subtitle"
+           HorizontalOptions="Center"/>
+    </Grid>
+</ContentPage>
